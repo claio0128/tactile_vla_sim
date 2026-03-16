@@ -1,0 +1,6 @@
+[submodule "mujoco_menagerie"]
+	path = mujoco_menagerie
+	url = https://github.com/google-deepmind/mujoco_menagerie.git
+[submodule "TACTO-MuJoCo"]
+	path = TACTO-MuJoCo
+	url = https://github.com/L3S/TACTO-MuJoCo.git

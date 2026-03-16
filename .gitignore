@@ -1,0 +1,4 @@
+venv/
+recorded_data/
+MUJOCO_LOG.TXT
+.DS_Store
